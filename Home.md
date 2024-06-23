@@ -1,1 +1,1 @@
-Welcome to the ChatRAG wiki!
+ChatRAG project report
